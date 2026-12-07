@@ -1,0 +1,2 @@
+! Hide promoted "TIP" listings from search results
+sreality.cz##ul[data-e2e="estates-list"] > li:has(.MuiChip-label:has-text(/^TIP$/))
