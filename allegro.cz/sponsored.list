@@ -1,0 +1,2 @@
+! Hide sponsored ("Sponzorované") offers from category and search listings
+allegro.cz##li:has(> article p:has-text(/^Sponzorované$/))
